@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Bonq</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <!-- Scoreboard (dynamic content) -->
+        <div id="scoreBoard"></div>
+        <!-- Canvas for the game -->
+        <canvas id="gameCanvas"></canvas>
+        <!-- Overlay for start and game over screens -->
+        <div id="overlay" class="hidden">
+            <div id="overlayContent">
+                <!-- Splash logo for BonqCoin -->
+                <img id="logoImage" src="bonqLogo.jpg" alt="BonqCoin logo" />
+                <!-- Game title and instructions -->
+                <h1 id="overlayTitle">Bonq</h1>
+                <p id="overlayMessage"></p>
+                <button id="startButton">Start Game</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
